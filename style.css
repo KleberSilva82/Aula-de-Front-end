@@ -1,0 +1,28 @@
+img{
+    width: 300px;
+}
+
+body{
+    background-color: rgb(145, 151, 117);
+}
+
+h1{
+    font-style: italic;
+}
+
+h1[id="1"] {
+    color: aqua;
+}
+
+p[id="1"] {
+  color: blue;
+}
+
+.destaque{
+    color: blueviolet;
+    background-color: cornflowerblue;
+}
+
+.secao{
+    background-color: darkkhaki;
+}
