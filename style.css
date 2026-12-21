@@ -4,25 +4,44 @@ img{
 
 body{
     background-color: rgb(145, 151, 117);
+    color: rgb(13, 97, 100);
 }
 
 h1{
     font-style: italic;
 }
 
-h1[id="t1"] {
+h2{
+    color: rgb(213, 68, 15);
+}
+
+#t1 {
     color: aqua;
 }
 
-p[id="p1"] {
+#p1 {
   color: blue;
 }
 
 .destaque{
     color: blueviolet;
-    background-color: cornflowerblue;
+    background-color: rgba(100, 149, 237, 0.9);
 }
 
 .secao{
     background-color: darkkhaki;
+}
+
+#formulario{
+    border: 3px solid #756321;
+    padding: 3px;
+}
+
+.secao p{
+    color: #0b4433;
+}
+
+h1, h2{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align:justify;
 }
